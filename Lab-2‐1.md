@@ -1,2 +1,1 @@
-During this lab we created a Cisco Network Academy Account and learned how to use Cisco packet tracer. 
-
+During this lab we created a Cisco Network Academy Account and learned how to use Cisco packet tracer. In this simulation in packet tracer we set up a network with six computers and two switches. We connected three computers to each of the switches. We then opened a terminal in one of these computers and then sent a ping request to another one of the computers on the network.
